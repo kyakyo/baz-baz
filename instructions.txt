@@ -1,0 +1,18 @@
+
+Run this commad on any of your drives C, F or D
+
+git clone https://github.com/kyakyo/baz-baz.git
+
+it will create the baz-baz folder on your computer depending on you decided
+to open your terminal from.
+
+Copy you files into the baz-baz folder.. 
+
+run these commands after in their order
+
+git add .
+git commit -m "copy files"
+git push
+
+//Note that "copy files" is the commit message that represents what we have done
+//and it can change to another message
